@@ -1,0 +1,23 @@
+{
+  "name": "byte-rubin",
+  "version": "0.1.0",
+  "description": "Standalone floatable desktop widget shell.",
+  "main": "out/main/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "electron": "^42.0.1",
+    "electron-vite": "^5.0.0",
+    "typescript": "^5.5.3",
+    "vite": "^7.3.3"
+  }
+}
