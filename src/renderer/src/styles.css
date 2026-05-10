@@ -100,3 +100,65 @@ body {
   border-radius: 0 0 34px 34px;
   transform: translateX(-50%);
 }
+
+/* Animation states */
+.character--idle .mouth {
+    transform: translateX(-50%) scale(1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.character--talking .mouth {
+    animation: talk 0.5s infinite alternate;
+}
+
+@keyframes talk {
+    from { transform: translateX(-50%) scaleY(1); }
+    to { transform: translateX(-50%) scaleY(1.2); }
+}
+
+.character--smile .mouth {
+    transform: translateX(-50%) translateY(2px) scale(1.1, 0.8);
+    border-radius: 0 0 50% 50%;
+    transition: transform 0.3s ease-in-out, border-radius 0.3s ease-in-out;
+}
+
+.character--eat .mouth {
+    animation: eat 0.4s infinite alternate;
+}
+
+@keyframes eat {
+    0% { transform: translateX(-50%) scale(1); }
+    50% { transform: translateX(-50%) scale(0.8, 1.2); }
+    100% { transform: translateX(-50%) scale(1); }
+}
+
+.character--vibing {
+    animation: vibe 1s infinite alternate;
+}
+
+@keyframes vibe {
+    from { transform: translateY(0); }
+    to { transform: translateY(-5px); }
+}
+
+.character--surfing {
+    animation: surf 2s infinite ease-in-out;
+}
+
+@keyframes surf {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(-3deg); }
+    75% { transform: rotate(3deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.character--tee-drinking .head {
+    transform: translateY(-5px) rotateZ(-5deg);
+    transition: transform 0.5s ease-in-out;
+}
+
+.character--snoozing .eye {
+    height: 2px;
+    transform: translateY(5px);
+    transition: height 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
